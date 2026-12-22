@@ -15,7 +15,7 @@
     "highlight.js": "^11.13.0",
     "pinia": "^4.1.1",
     "vue": "^3.5.48",
-    "vue-router": "^5.7.5",
+    "vue-router": "^5.7.6",
     "vuedraggable": "^4.1.0"
   },
   "devDependencies": {
